@@ -1,10 +1,10 @@
   ---                                                                                                                                                                                                                
   Pumpkinhead Privacy Policy                                
                             
-  Last updated: May 2026
+  Last updated: December 2026
                                                                                                                                                                                                                      
   What we collect
-  Pumpkinhead stores baby event logs (feeds, diapers, sleep, play, notes) and optional photos you attach to events. No data is collected by the developer.                                                           
+  Pumpkinhead stores baby event logs (feeds, diapers, sleep, play, notes), growth measurements, your baby's profile (name, birthdate, gender), and optional photos you attach to events. No data is collected by the developer.                                                           
                                                                                                                                                                                                                      
   Where it's stored
   All data is stored on your device and, if you are signed into iCloud, synced to your private iCloud account via Apple's CloudKit. The developer has no access to this data.                                        
